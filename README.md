@@ -15,7 +15,7 @@
 - CSV export
 
 ## 🔑 API Used
-GET /api/v2/routing/queues?pageSize=100&pageNumber=1
+Curl URL : https://api.usw2.pure.cloud/api/v2/routing/queues?pageSize=100&pageNumber={{pageNumber}}
 
 ## 📊 Sample Output
 
